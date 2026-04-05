@@ -18,3 +18,8 @@ local.properties
 .idea
 .kotlin
 .vscode
+
+# Signing
+keystore.properties
+*.keystore
+*.jks
